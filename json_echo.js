@@ -4,7 +4,7 @@ const http = require('http');
 const port = process.argv[2];
 
 const server = http.createServer((req, res) => {
-  // Ваша програма повинна обробляти POST /json-echo
+  // Програма повинна обробляти POST /json-echo
   if (req.method === 'POST' && req.url === '/json-echo') {
     let body = '';
 
